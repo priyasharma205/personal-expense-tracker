@@ -11,3 +11,60 @@ ul { list-style: none; padding: 0; margin-top: 20px; }
 li { display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #eee; }
 li small { color: #777; }
 .delete { background: #ef4444; padding: 5px 10px; font-size: 14px; }
+/* ----- Login box and top bar ----- */
+.auth {
+    max-width: 380px;
+    margin: 80px auto;
+}
+
+#authMsg {
+    color: #e74c3c;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.user-area {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+}
+
+/* ----- Dark mode ----- */
+body.dark {
+    background: linear-gradient(135deg, #0f0c29, #302b63);
+    color: #eeeeee;
+}
+
+body.dark .card {
+    background: #1f2037;
+}
+
+body.dark h2 {
+    color: #a5b4fc;
+}
+
+body.dark input,
+body.dark select {
+    background: #2b2d4a;
+    color: #eeeeee;
+    border-color: #444;
+}
+
+body.dark #expenseList li {
+    background: #2b2d4a;
+}
+
+body.dark #categorySummary li {
+    border-bottom-color: #3a3c5c;
+}
+
+body.dark a {
+    color: #a5b4fc;
+}
