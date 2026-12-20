@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+    <h1>Expense Tracker</h1>
+
+    <section>
+<h2>Monthly Budget</h2>
+<label>
+    <input type="number" id="budget" min="0">
+    <p id="budgetstatus"></p>
+</label>
+    </section>
+
+<section>
+    <h2>Add Expense</h2>
+    <form id="expense form">
+<label>
+<input type="text" id="name" placeholder="what did you spend on">
+</label>
+
+<label>
+<input type="number" id="amount" placeholder="enter amount">
+</label>
+
+<label>
+<input type="date" id="date">
+</label>
+
+<label>
+<select id="Category">
+    <option>Food</option>
+    <option>Shopping</option>
+    <option>Travel</option>
+    <option>Education</option>
+    <option>Bills</option>
+    <option>Entertainment</option>
+    <option>Other</option>
+</select>
+</label>
+
+<button type="Submit">Add Expenses</button>
+</form>
+</section>
+
+<section>
+    <h2>Summary</h2>
+<p>Total: <span id="total">0</span></p>
+<ul id="categorySummary"></ul>
+</section>
+
+<section>
+<h2>Expenses</h2>
+<input type="search" id="search" placeholder="Search...">
+<select id="filterCategory">
+    <option value="All">All categories</option>
+</select>
+
+<p id="emptyMsg">No expenses yet</p>
+<ul id="expenseList"></ul>
+<button type="button" id="clearAll">Clear All</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
